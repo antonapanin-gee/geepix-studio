@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GeePix Studio — 5 Reels in 48 Hours</title>
+<meta name="description" content="Short-form video editing studio. We turn your long videos into Reels that sell. 5 Reels in 48 hours — $275.">
+<style>
+  :root{
+    --bg:#0b0b10; --panel:#14141d; --panel2:#1a1a26;
+    --text:#f4f4f7; --muted:#a7a7b8; --accent:#ffb02e; --accent2:#ff7847;
+    --line:#262635; --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:800;font-size:20px;letter-spacing:.4px}
+  .logo span{color:var(--accent)}
+  .ig{color:var(--muted);text-decoration:none;font-size:14px;border:1px solid var(--line);padding:8px 14px;border-radius:999px}
+  .ig:hover{color:var(--text);border-color:var(--accent)}
+  .hero{padding:56px 0 40px;text-align:center}
+  .badge{display:inline-block;background:var(--panel2);border:1px solid var(--line);color:var(--accent);font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  h1{font-size:clamp(34px,6vw,58px);line-height:1.08;font-weight:900;letter-spacing:-.5px}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);font-size:clamp(16px,2.4vw,20px);max-width:640px;margin:20px auto 0}
+  .price{margin:34px auto 0;display:inline-block;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 30px}
+  .price b{font-size:34px}
+  .price small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+  .cta{display:inline-block;margin-top:26px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#14100a;font-weight:800;font-size:17px;padding:16px 34px;border-radius:999px;text-decoration:none}
+  .cta:hover{opacity:.92}
+  .note{color:var(--muted);font-size:13px;margin-top:12px}
+  section{padding:44px 0}
+  h2{font-size:clamp(24px,4vw,34px);font-weight:800;text-align:center;margin-bottom:8px}
+  .lead{color:var(--muted);text-align:center;max-width:560px;margin:0 auto 30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .card h3{font-size:17px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .thumb{aspect-ratio:9/16;border-radius:12px;background:linear-gradient(160deg,#23233a,#12121c);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;margin-bottom:14px;border:1px dashed #34344a;text-align:center;padding:10px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;counter-reset:step}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .step b{display:block;font-size:15px;margin-bottom:6px}
+  .step b::before{counter-increment:step;content:counter(step) ". ";color:var(--accent)}
+  .step p{color:var(--muted);font-size:15px}
+  ul.check{list-style:none;max-width:560px;margin:0 auto}
+  ul.check li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:16px}
+  ul.check li::before{content:"✓ ";color:var(--accent);font-weight:800}
+  ul.check li:last-child{border-bottom:none}
+  .final{text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:44px 24px;margin:20px 0 54px}
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">GeePix <span>Studio</span></div>
+    <a class="ig" href="https://www.instagram.com/geepix.studio/" target="_blank" rel="noopener">Instagram — @geepix.studio</a>
+  </header>
+
+  <div class="hero">
+    <div class="badge">Short-form editing studio</div>
+    <h1>Your long videos, turned into <span class="grad">Reels that sell</span>.<br>5 Reels in 48 hours.</h1>
+    <p class="sub">We help US fitness &amp; wellness businesses turn YouTube and podcast footage into captioned, hook-first Reels. You send links. We deliver.</p>
+    <div>
+      <div class="price"><b>$275</b> per sprint<small>5 Reels · 48-hour delivery · 1 revision round</small></div>
+    </div>
+    <br>
+    <a class="cta" href="https://www.instagram.com/geepix.studio/" target="_blank" rel="noopener">DM us on Instagram to start</a>
+    <p class="note">100% upfront via Zelle or Stripe · No retainer · 2 slots per week</p>
+  </div>
+
+  <section>
+    <h2>Samples</h2>
+    <p class="lead">Real edits, real hooks. Full samples on our Instagram.</p>
+    <div class="grid">
+      <div class="card"><div class="thumb">Sample 1<br>Talking-head re-edit</div><h3>Talking-head re-edit</h3><p>A long video cut into a 30-second Reel: new hook, captions, punch-ins, CTA.</p></div>
+      <div class="card"><div class="thumb">Sample 2<br>B-roll fitness cut</div><h3>B-roll fitness cut</h3><p>Raw training footage turned into a fast, beat-synced Reel with text plates.</p></div>
+      <div class="card"><div class="thumb">Sample 3<br>Product ad style</div><h3>Product ad style</h3><p>A 20-second product video in UGC ad format, built for paid and organic reach.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <p class="lead">From links to finished Reels in two days.</p>
+    <div class="steps">
+      <div class="step"><b>You send links</b><p>5 long videos (YouTube, podcast, talking-head) plus your offer link.</p></div>
+      <div class="step"><b>We edit</b><p>Hooks in the first 3 seconds, word-by-word captions, B-roll, sound design, CTA.</p></div>
+      <div class="step"><b>You post</b><p>Finished Reels delivered by Drive link in 48 hours. One revision round included.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What's inside the sprint</h2>
+    <ul class="check">
+      <li>5 edited Reels from your existing footage</li>
+      <li>Hook-first openings built for retention</li>
+      <li>Word-by-word captions in your style</li>
+      <li>B-roll, zooms and sound design</li>
+      <li>CTA to your offer in every Reel</li>
+      <li>48-hour delivery, 1 revision round</li>
+    </ul>
+  </section>
+
+  <div class="final">
+    <h2>Need a page for those Reels to sell?</h2>
+    <p class="lead" style="margin-bottom:22px">Add a single offer page, built in 48 hours — headline, offer, testimonials, checkout. <b style="color:var(--text)">$550.</b></p>
+    <a class="cta" href="https://www.instagram.com/geepix.studio/" target="_blank" rel="noopener">DM us on Instagram to start</a>
+    <p class="note">Reels sprint $275 · Landing page $550 · Paid upfront via Zelle or Stripe</p>
+  </div>
+
+  <footer>GeePix Studio · Short-form video editing · studio.geepix.art</footer>
+</div>
+</body>
+</html>
